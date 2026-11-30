@@ -19,4 +19,4 @@ Coming soon. Each project will get its own folder with the data, the work and th
 
 | Week | Dates | What I learned | What I built | Link |
 |------|-------|----------------|--------------|------|
-| 1 | 26 Nov - 29 Nov 2026 | DA roadmap, career outlook, setup | This repo | - |
+| 1 | 26 Nov - 29 Nov 2026 | DA roadmap and career outlook, Excel basics and formulas, logical functions (IF, AND, OR) | Rebuilt my LinkedIn profile, set up this repo | [LinkedIn post](https://lnkd.in/p/gpFPdvHd) |
