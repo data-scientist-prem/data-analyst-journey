@@ -86,6 +86,6 @@ Add new expenses to Cleaned_Transactions. For a new category, add it to Monthly_
 
 `Prem Gupta - Budget Tracker.xlsx`
 
-The data is fictional and was provided with the project brief.
+The Codebasics Data Analyst roadmap only asks for a monthly budget tracker with dummy numbers. The scenario (Rohan), the project brief and the practice dataset are fictional and were created with Claude (Anthropic) for this project.
 
-Built with guidance from Claude (Anthropic), which explained the brief, reviewed my work against the data and kept the project log. The analysis, decisions and formulas are my own.
+Claude also reviewed my work against the data and kept the project log. The analysis, decisions and formulas are my own.
