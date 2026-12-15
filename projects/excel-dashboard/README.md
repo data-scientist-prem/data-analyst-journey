@@ -21,10 +21,14 @@ The dashboard has four panels. Each one is built from its own pivot table that k
 
 1. **Dashboard 1:** top 5 executives by Total Sales, with a bar chart
 2. **Dashboard 2:** bottom 5 executives by Total Sales
-3. **Dashboard 3:** top 5 by Target Hit %, with a pie chart
-4. **Dashboard 4:** top 5 by Away From Target % (the furthest from target), with a line chart
+3. **Dashboard 3:** top 5 by Target Hit %, with a bar chart
+4. **Dashboard 4:** top 5 by Away From Target % (the furthest from target), with a bar chart
 
 A Region slicer at the top filters the panels. In the screenshot below, Patna is selected. The panels then show the five best and five weakest of the 17 Patna executives. Janardan Mishra has the most sales (355) and Raji Abraham the fewest (189).
+
+## Chart review
+
+My first version used a pie chart for Target Hit % and a line chart for Away From Target %. A pie chart splits one whole into parts, but the five Target Hit % scores (71%, 64.4%, 70%, 70.6%, 60.2%) add up to 336%. A line chart shows change over time, but these are five different people. I replaced both with bar charts and set the value axis of all three bar charts to start at 0, so the bar lengths match the values.
 
 ## The part I found most useful: checkboxes that connect the slicer
 
