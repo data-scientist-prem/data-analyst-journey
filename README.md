@@ -15,6 +15,7 @@ Land a Data Analyst job or internship by April-May 2027.
 ## Projects
 - [Monthly Budget Tracker (Excel)](projects/budget-tracker/): cleaned 125 hand-typed expense records and built a workbook with formulas, pivot tables and charts to show where the money goes and whether the savings goal was met.
 - [Sales Executive Dashboard (Excel)](projects/excel-dashboard/): an interactive dashboard for 141 sales executives across 8 regions, with pivot tables, pivot charts and a region slicer. A small VBA macro lets checkboxes decide which panels respond to the slicer.
+- [Online Store Support Ticket Report (Excel)](projects/support-ticket-report/): a one-page report on 640 support tickets, built with four pivot tables, four pivot charts and a month slicer, that shows which issues, channels and cities need attention first and ends with three recommended actions.
 
 ## Weekly log
 
